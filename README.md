@@ -2,7 +2,6 @@
 
 ## Student Information
 - **Student Name:** [Mazat Yersultan]
-- **Student ID:** [Your ID]
 - **Date:** 17.02.2026
 
 ## Project Structure
