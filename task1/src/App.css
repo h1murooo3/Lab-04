@@ -1,0 +1,17 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.App h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.App h2 {
+  color: #666;
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  font-weight: normal;
+}
+
